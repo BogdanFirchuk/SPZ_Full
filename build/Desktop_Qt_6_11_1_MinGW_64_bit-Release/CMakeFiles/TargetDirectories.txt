@@ -1,0 +1,5 @@
+C:/Spz_Kursowa/CoffModuleViewer/build/Desktop_Qt_6_11_1_MinGW_64_bit-Release/CMakeFiles/CoffModuleViewer.dir
+C:/Spz_Kursowa/CoffModuleViewer/build/Desktop_Qt_6_11_1_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+C:/Spz_Kursowa/CoffModuleViewer/build/Desktop_Qt_6_11_1_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+C:/Spz_Kursowa/CoffModuleViewer/build/Desktop_Qt_6_11_1_MinGW_64_bit-Release/CMakeFiles/CoffModuleViewer_autogen_timestamp_deps.dir
+C:/Spz_Kursowa/CoffModuleViewer/build/Desktop_Qt_6_11_1_MinGW_64_bit-Release/CMakeFiles/CoffModuleViewer_autogen.dir

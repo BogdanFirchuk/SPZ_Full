@@ -1,0 +1,5 @@
+D:/SPZ_TP_3KYRS/Markhyvka/boddya_05/CoffModuleViewer/build-mingw/CMakeFiles/CoffModuleViewer.dir
+D:/SPZ_TP_3KYRS/Markhyvka/boddya_05/CoffModuleViewer/build-mingw/CMakeFiles/edit_cache.dir
+D:/SPZ_TP_3KYRS/Markhyvka/boddya_05/CoffModuleViewer/build-mingw/CMakeFiles/rebuild_cache.dir
+D:/SPZ_TP_3KYRS/Markhyvka/boddya_05/CoffModuleViewer/build-mingw/CMakeFiles/CoffModuleViewer_autogen_timestamp_deps.dir
+D:/SPZ_TP_3KYRS/Markhyvka/boddya_05/CoffModuleViewer/build-mingw/CMakeFiles/CoffModuleViewer_autogen.dir
